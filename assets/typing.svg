@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="66" viewBox="0 0 780 66">
+  <defs>
+    <linearGradient id="bd" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6a11cb"/>
+      <stop offset="100%" stop-color="#2575fc"/>
+    </linearGradient>
+  </defs>
+  <rect x="1.5" y="1.5" width="777" height="63" rx="32" fill="#141432" stroke="url(#bd)" stroke-width="3"/>
+  <g font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="23" font-weight="600" text-anchor="middle" fill="#ffffff" direction="rtl">
+    <text x="390" y="41" opacity="0">تیم دیجیتال و فناوری
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="4s" begin="0s" repeatCount="indefinite"/>
+    </text>
+    <text x="390" y="41" opacity="0">طراحی وب‌سایت مدرن و ریسپانسیو
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="4s" begin="1s" repeatCount="indefinite"/>
+    </text>
+    <text x="390" y="41" opacity="0">سئو و بازاریابی دیجیتال
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="4s" begin="2s" repeatCount="indefinite"/>
+    </text>
+    <text x="390" y="41" opacity="0">گرافیک و هویت بصری برند
+      <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.03;0.22;0.25;1" dur="4s" begin="3s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
