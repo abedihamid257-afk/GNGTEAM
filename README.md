@@ -1,17 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a11cb,50:8e2de2,100:2575fc&height=200&section=header&text=GNGTEAM&fontSize=80&fontColor=ffffff&animation=twinkling&desc=Digital%20%C2%B7%20Technology%20%C2%B7%20Web%20Design&descSize=18&descAlignY=72" width="100%" alt="GNGTEAM Banner"/>
+<img src="./assets/banner.svg" width="100%" alt="GNGTEAM"/>
 
 # GNGTEAM
 ### 🚀 تیم دیجیتال، فناوری و طراحی وب
 
 [![Website](https://img.shields.io/badge/Website-gngteam.ir-6a11cb?style=for-the-badge&logo=google-chrome&logoColor=white)](https://gngteam.ir)
 [![GitHub](https://img.shields.io/badge/GitHub-GNGTEAM-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/abedihamid257-afk/GNGTEAM)
-[![Visitors](https://komarev.com/ghpvc/?username=abedihamid257-afk&color=blueviolet&style=for-the-badge&label=Visitors)](https://gngteam.ir)
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=8E2DE2&center=true&vCenter=true&width=650&lines=Digital+Agency+%F0%9F%9A%80;Web+Design+%26+Development+%F0%9F%92%BB;SEO+%26+Digital+Marketing+%F0%9F%93%88;Graphics+%26+Branding+%F0%9F%8E%A8" alt="Typing SVG"/>
+<img src="./assets/typing.svg" width="780" alt="typing animation"/>
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+<img src="./assets/divider.svg" width="100%" alt="divider"/>
 
 </div>
 
@@ -47,25 +46,16 @@
 ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 
-## 📊 آمار GitHub
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=abedihamid257-afk&show_icons=true&theme=radical&hide_border=true&bg_color=0,D11434,8E2DE2&title_color=fff&icon_color=fff&text_color=fff" height="165" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abedihamid257-afk&layout=compact&theme=radical&hide_border=true&bg_color=0,8E2DE2,2575FC&title_color=fff&text_color=fff" height="165" alt="Top languages"/>
-
-</div>
-
 </div>
 
 <div align="center">
 
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="divider"/>
+<img src="./assets/divider.svg" width="100%" alt="divider"/>
 
 ### 🌐 ما را دنبال کنید
 
 [![Website](https://img.shields.io/badge/🌐-gngteam.ir-6a11cb?style=for-the-badge)](https://gngteam.ir)
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2575fc,50:8e2de2,100:6a11cb&height=120&section=footer&text=GNGTEAM.ir&fontSize=35&fontColor=ffffff&animation=twinkling" width="100%" alt="Footer"/>
+<img src="./assets/footer.svg" width="100%" alt="GNGTEAM.ir"/>
 
 </div>
