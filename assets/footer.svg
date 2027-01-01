@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="140" viewBox="0 0 920 140">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2575fc"/>
+      <stop offset="55%" stop-color="#8e2de2"/>
+      <stop offset="100%" stop-color="#6a11cb"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="140" fill="url(#bg2)"/>
+  <g fill="#ffffff" opacity="0.15">
+    <g>
+      <path d="M0 28 C 150 60, 300 -10, 460 28 S 770 60, 920 28 L 920 0 L 0 0 Z"/>
+      <path d="M920 28 C 1070 60, 1220 -10, 1380 28 S 1690 60, 1840 28 L 1840 0 L 920 0 Z"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-920 0" dur="7s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <text x="460" y="88" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="40" font-weight="700" fill="#ffffff" letter-spacing="2">GNGTEAM.ir</text>
+  <text x="460" y="118" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ffffff" opacity="0.8" letter-spacing="3">GITHUB.COM/ABEDIHAMID257-AFK/GNGTEAM</text>
+</svg>
