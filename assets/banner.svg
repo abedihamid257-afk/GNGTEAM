@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="230" viewBox="0 0 920 230">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6a11cb"/>
+      <stop offset="55%" stop-color="#8e2de2"/>
+      <stop offset="100%" stop-color="#2575fc"/>
+    </linearGradient>
+  </defs>
+  <rect width="920" height="230" fill="url(#bg)"/>
+  <g fill="#ffffff" opacity="0.18">
+    <g>
+      <path d="M0 190 C 150 150, 300 230, 460 190 S 770 150, 920 190 L 920 230 L 0 230 Z"/>
+      <path d="M920 190 C 1070 150, 1220 230, 1380 190 S 1690 150, 1840 190 L 1840 230 L 920 230 Z"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-920 0" dur="9s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <g fill="#ffffff" opacity="0.12">
+    <g>
+      <path d="M0 205 C 180 175, 320 235, 500 205 S 800 175, 920 205 L 920 230 L 0 230 Z"/>
+      <path d="M920 205 C 1100 175, 1240 235, 1420 205 S 1720 175, 1840 205 L 1840 230 L 920 230 Z"/>
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-920 0" dur="6s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <text x="460" y="62" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#ffffff" opacity="0.75" letter-spacing="4">DIGITAL · TECHNOLOGY · WEB DESIGN</text>
+  <text x="460" y="118" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="700" fill="#ffffff" letter-spacing="6">GNGTEAM</text>
+  <text x="460" y="158" text-anchor="middle" direction="rtl" font-family="Vazirmatn, Tahoma, Arial, sans-serif" font-size="24" fill="#ffffff" opacity="0.92">تیم دیجیتال، فناوری و طراحی وب</text>
+</svg>
